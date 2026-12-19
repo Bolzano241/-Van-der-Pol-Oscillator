@@ -1,0 +1,1 @@
+mu = 1.0, pas = 0.005 : erreur max RK4 vs solve_ivp = 1.34e-08
